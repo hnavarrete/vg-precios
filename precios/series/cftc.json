@@ -5,11 +5,6 @@
  "series": {
   "cacao": [
    {
-    "fecha": "2023-11-28",
-    "fondos_neto": 77119,
-    "interes_abierto": 286199
-   },
-   {
     "fecha": "2023-12-05",
     "fondos_neto": 71029,
     "interes_abierto": 281714
@@ -783,14 +778,14 @@
     "fecha": "2026-11-17",
     "fondos_neto": -19213,
     "interes_abierto": 170032
+   },
+   {
+    "fecha": "2026-11-24",
+    "fondos_neto": -15974,
+    "interes_abierto": 161527
    }
   ],
   "cafe": [
-   {
-    "fecha": "2023-11-28",
-    "fondos_neto": 28271,
-    "interes_abierto": 193911
-   },
    {
     "fecha": "2023-12-05",
     "fondos_neto": 35788,
@@ -1565,14 +1560,14 @@
     "fecha": "2026-11-17",
     "fondos_neto": 9023,
     "interes_abierto": 140012
+   },
+   {
+    "fecha": "2026-11-24",
+    "fondos_neto": 5690,
+    "interes_abierto": 139904
    }
   ],
   "azucar": [
-   {
-    "fecha": "2023-11-28",
-    "fondos_neto": 161776,
-    "interes_abierto": 875946
-   },
    {
     "fecha": "2023-12-05",
     "fondos_neto": 111997,
@@ -2347,6 +2342,11 @@
     "fecha": "2026-11-17",
     "fondos_neto": 187043,
     "interes_abierto": 1144499
+   },
+   {
+    "fecha": "2026-11-24",
+    "fondos_neto": 154600,
+    "interes_abierto": 1121092
    }
   ]
  }
