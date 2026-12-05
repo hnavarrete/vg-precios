@@ -1,10 +1,10 @@
 {
  "contrato": "vg-precios/1",
- "generado": "2026-12-01T05:37:21+00:00",
- "fecha_ecuador": "2026-12-01",
+ "generado": "2026-12-05T03:38:01+00:00",
+ "fecha_ecuador": "2026-12-04",
  "fuentes": {
   "cftc_cot": {
-   "fecha": "2026-11-24",
+   "fecha": "2026-12-01",
    "estado": "ok"
   }
  },
@@ -19,10 +19,10 @@
    "zona": "mundo",
    "unidad": "contratos",
    "moneda": null,
-   "valor": -15974,
+   "valor": -16431,
    "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
-   "fecha": "2026-11-24",
-   "n_reportes": 204,
+   "fecha": "2026-12-01",
+   "n_reportes": 205,
    "rango": {
     "min": -23084,
     "max": 82572,
@@ -30,49 +30,49 @@
    },
    "confianza": "oficial",
    "senal": {
-    "neto_pct_interes_abierto": -9.9,
-    "cambio_neto_semana": 3239,
-    "percentil_3_anios": 6,
-    "lectura": "Fondos en cacao: vendidos en neto, 15.974 contratos (-9,9 % del interés abierto); compraron 3.239 contratos en la semana. Su posición supera o iguala la del 6 % de las semanas de los últimos 3 años."
+    "neto_pct_interes_abierto": -10.2,
+    "cambio_neto_semana": -457,
+    "percentil_3_anios": 5,
+    "lectura": "Fondos en cacao: vendidos en neto, 16.431 contratos (-10,2 % del interés abierto); vendieron 457 contratos en la semana. Su posición supera o iguala la del 5 % de las semanas de los últimos 3 años."
    },
    "detalle": {
-    "interes_abierto": 161527,
+    "interes_abierto": 161000,
     "contrato": "contracts of 10 metric tons",
     "categorias": {
      "productores": {
-      "largo": 39751,
-      "corto": 58482,
+      "largo": 39208,
+      "corto": 58046,
       "spread": 0,
-      "neto": -18731,
-      "cambio_neto": -3032
+      "neto": -18838,
+      "cambio_neto": -107
      },
      "swaps": {
-      "largo": 40973,
-      "corto": 9439,
-      "spread": 6337,
-      "neto": 31534,
-      "cambio_neto": -2009
+      "largo": 42029,
+      "corto": 9425,
+      "spread": 5830,
+      "neto": 32604,
+      "cambio_neto": 1070
      },
      "fondos": {
-      "largo": 17139,
-      "corto": 33113,
-      "spread": 22211,
-      "neto": -15974,
-      "cambio_neto": 3239
+      "largo": 16750,
+      "corto": 33181,
+      "spread": 22445,
+      "neto": -16431,
+      "cambio_neto": -457
      },
      "otros": {
-      "largo": 10155,
-      "corto": 8012,
-      "spread": 15175,
-      "neto": 2143,
-      "cambio_neto": 583
+      "largo": 10680,
+      "corto": 8620,
+      "spread": 14216,
+      "neto": 2060,
+      "cambio_neto": -83
      },
      "no_reportables": {
-      "largo": 9786,
-      "corto": 8758,
+      "largo": 9842,
+      "corto": 9237,
       "spread": 0,
-      "neto": 1028,
-      "cambio_neto": 1219
+      "neto": 605,
+      "cambio_neto": -423
      }
     }
    },
@@ -93,60 +93,60 @@
    "zona": "mundo",
    "unidad": "contratos",
    "moneda": null,
-   "valor": 5690,
+   "valor": 4358,
    "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
-   "fecha": "2026-11-24",
-   "n_reportes": 336,
+   "fecha": "2026-12-01",
+   "n_reportes": 334,
    "rango": {
-    "min": 5690,
+    "min": 4358,
     "max": 72818,
     "semanas": 156
    },
    "confianza": "oficial",
    "senal": {
-    "neto_pct_interes_abierto": 4.1,
-    "cambio_neto_semana": -3333,
+    "neto_pct_interes_abierto": 3.1,
+    "cambio_neto_semana": -1332,
     "percentil_3_anios": 1,
-    "lectura": "Fondos en café: comprados en neto, 5.690 contratos (+4,1 % del interés abierto); vendieron 3.333 contratos en la semana. Su posición supera o iguala la del 1 % de las semanas de los últimos 3 años."
+    "lectura": "Fondos en café: comprados en neto, 4.358 contratos (+3,1 % del interés abierto); vendieron 1.332 contratos en la semana. Su posición supera o iguala la del 1 % de las semanas de los últimos 3 años."
    },
    "detalle": {
-    "interes_abierto": 139904,
+    "interes_abierto": 139594,
     "contrato": "contracts of 37,500 pounds",
     "categorias": {
      "productores": {
-      "largo": 32530,
-      "corto": 49605,
+      "largo": 32944,
+      "corto": 48716,
       "spread": 0,
-      "neto": -17075,
-      "cambio_neto": 2312
+      "neto": -15772,
+      "cambio_neto": 1303
      },
      "swaps": {
-      "largo": 28276,
-      "corto": 17606,
-      "spread": 2243,
-      "neto": 10670,
-      "cambio_neto": 270
+      "largo": 28077,
+      "corto": 17334,
+      "spread": 2475,
+      "neto": 10743,
+      "cambio_neto": 73
      },
      "fondos": {
-      "largo": 28915,
-      "corto": 23225,
-      "spread": 17472,
-      "neto": 5690,
-      "cambio_neto": -3333
+      "largo": 27344,
+      "corto": 22986,
+      "spread": 19159,
+      "neto": 4358,
+      "cambio_neto": -1332
      },
      "otros": {
-      "largo": 8651,
-      "corto": 6865,
-      "spread": 16106,
-      "neto": 1786,
-      "cambio_neto": 1759
+      "largo": 8543,
+      "corto": 6924,
+      "spread": 14605,
+      "neto": 1619,
+      "cambio_neto": -167
      },
      "no_reportables": {
-      "largo": 5711,
-      "corto": 6782,
+      "largo": 6447,
+      "corto": 7395,
       "spread": 0,
-      "neto": -1071,
-      "cambio_neto": -1008
+      "neto": -948,
+      "cambio_neto": 123
      }
     }
    },
@@ -167,10 +167,10 @@
    "zona": "mundo",
    "unidad": "contratos",
    "moneda": null,
-   "valor": 154600,
+   "valor": 162051,
    "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
-   "fecha": "2026-11-24",
-   "n_reportes": 270,
+   "fecha": "2026-12-01",
+   "n_reportes": 268,
    "rango": {
     "min": -238217,
     "max": 264530,
@@ -178,49 +178,49 @@
    },
    "confianza": "oficial",
    "senal": {
-    "neto_pct_interes_abierto": 13.8,
-    "cambio_neto_semana": -32443,
+    "neto_pct_interes_abierto": 14.4,
+    "cambio_neto_semana": 7451,
     "percentil_3_anios": 92,
-    "lectura": "Fondos en azúcar: comprados en neto, 154.600 contratos (+13,8 % del interés abierto); vendieron 32.443 contratos en la semana. Su posición supera o iguala la del 92 % de las semanas de los últimos 3 años."
+    "lectura": "Fondos en azúcar: comprados en neto, 162.051 contratos (+14,4 % del interés abierto); compraron 7.451 contratos en la semana. Su posición supera o iguala la del 92 % de las semanas de los últimos 3 años."
    },
    "detalle": {
-    "interes_abierto": 1121092,
+    "interes_abierto": 1126900,
     "contrato": "contracts of 112,000 pounds",
     "categorias": {
      "productores": {
-      "largo": 240507,
-      "corto": 504828,
+      "largo": 241790,
+      "corto": 510859,
       "spread": 0,
-      "neto": -264321,
-      "cambio_neto": 38616
+      "neto": -269069,
+      "cambio_neto": -4748
      },
      "swaps": {
-      "largo": 252364,
-      "corto": 139741,
-      "spread": 26445,
-      "neto": 112623,
-      "cambio_neto": 3290
+      "largo": 245972,
+      "corto": 147746,
+      "spread": 24041,
+      "neto": 98226,
+      "cambio_neto": -14397
      },
      "fondos": {
-      "largo": 247456,
-      "corto": 92856,
-      "spread": 144730,
-      "neto": 154600,
-      "cambio_neto": -32443
+      "largo": 247772,
+      "corto": 85721,
+      "spread": 153234,
+      "neto": 162051,
+      "cambio_neto": 7451
      },
      "otros": {
-      "largo": 45454,
-      "corto": 86499,
-      "spread": 74106,
-      "neto": -41045,
-      "cambio_neto": -2298
+      "largo": 46714,
+      "corto": 88385,
+      "spread": 69003,
+      "neto": -41671,
+      "cambio_neto": -626
      },
      "no_reportables": {
-      "largo": 90030,
-      "corto": 51887,
+      "largo": 98374,
+      "corto": 47911,
       "spread": 0,
-      "neto": 38143,
-      "cambio_neto": -7165
+      "neto": 50463,
+      "cambio_neto": 12320
      }
     }
    },

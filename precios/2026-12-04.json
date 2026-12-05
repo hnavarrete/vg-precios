@@ -1,0 +1,235 @@
+{
+ "contrato": "vg-precios/1",
+ "generado": "2026-12-05T03:38:01+00:00",
+ "fecha_ecuador": "2026-12-04",
+ "fuentes": {
+  "cftc_cot": {
+   "fecha": "2026-12-01",
+   "estado": "ok"
+  }
+ },
+ "registros": [
+  {
+   "fuente": "CFTC · Commitments of Traders",
+   "fuente_id": "cftc_cot",
+   "tipo": "posicion",
+   "producto": "cacao",
+   "variedad": null,
+   "mercado": "ICE Nueva York",
+   "zona": "mundo",
+   "unidad": "contratos",
+   "moneda": null,
+   "valor": -16431,
+   "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
+   "fecha": "2026-12-01",
+   "n_reportes": 205,
+   "rango": {
+    "min": -23084,
+    "max": 82572,
+    "semanas": 156
+   },
+   "confianza": "oficial",
+   "senal": {
+    "neto_pct_interes_abierto": -10.2,
+    "cambio_neto_semana": -457,
+    "percentil_3_anios": 5,
+    "lectura": "Fondos en cacao: vendidos en neto, 16.431 contratos (-10,2 % del interés abierto); vendieron 457 contratos en la semana. Su posición supera o iguala la del 5 % de las semanas de los últimos 3 años."
+   },
+   "detalle": {
+    "interes_abierto": 161000,
+    "contrato": "contracts of 10 metric tons",
+    "categorias": {
+     "productores": {
+      "largo": 39208,
+      "corto": 58046,
+      "spread": 0,
+      "neto": -18838,
+      "cambio_neto": -107
+     },
+     "swaps": {
+      "largo": 42029,
+      "corto": 9425,
+      "spread": 5830,
+      "neto": 32604,
+      "cambio_neto": 1070
+     },
+     "fondos": {
+      "largo": 16750,
+      "corto": 33181,
+      "spread": 22445,
+      "neto": -16431,
+      "cambio_neto": -457
+     },
+     "otros": {
+      "largo": 10680,
+      "corto": 8620,
+      "spread": 14216,
+      "neto": 2060,
+      "cambio_neto": -83
+     },
+     "no_reportables": {
+      "largo": 9842,
+      "corto": 9237,
+      "spread": 0,
+      "neto": 605,
+      "cambio_neto": -423
+     }
+    }
+   },
+   "validacion": {
+    "estado": "ok",
+    "notas": []
+   },
+   "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
+   "licencia": "dominio público (gobierno de EE. UU.)"
+  },
+  {
+   "fuente": "CFTC · Commitments of Traders",
+   "fuente_id": "cftc_cot",
+   "tipo": "posicion",
+   "producto": "cafe",
+   "variedad": "arábica",
+   "mercado": "ICE Nueva York",
+   "zona": "mundo",
+   "unidad": "contratos",
+   "moneda": null,
+   "valor": 4358,
+   "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
+   "fecha": "2026-12-01",
+   "n_reportes": 334,
+   "rango": {
+    "min": 4358,
+    "max": 72818,
+    "semanas": 156
+   },
+   "confianza": "oficial",
+   "senal": {
+    "neto_pct_interes_abierto": 3.1,
+    "cambio_neto_semana": -1332,
+    "percentil_3_anios": 1,
+    "lectura": "Fondos en café: comprados en neto, 4.358 contratos (+3,1 % del interés abierto); vendieron 1.332 contratos en la semana. Su posición supera o iguala la del 1 % de las semanas de los últimos 3 años."
+   },
+   "detalle": {
+    "interes_abierto": 139594,
+    "contrato": "contracts of 37,500 pounds",
+    "categorias": {
+     "productores": {
+      "largo": 32944,
+      "corto": 48716,
+      "spread": 0,
+      "neto": -15772,
+      "cambio_neto": 1303
+     },
+     "swaps": {
+      "largo": 28077,
+      "corto": 17334,
+      "spread": 2475,
+      "neto": 10743,
+      "cambio_neto": 73
+     },
+     "fondos": {
+      "largo": 27344,
+      "corto": 22986,
+      "spread": 19159,
+      "neto": 4358,
+      "cambio_neto": -1332
+     },
+     "otros": {
+      "largo": 8543,
+      "corto": 6924,
+      "spread": 14605,
+      "neto": 1619,
+      "cambio_neto": -167
+     },
+     "no_reportables": {
+      "largo": 6447,
+      "corto": 7395,
+      "spread": 0,
+      "neto": -948,
+      "cambio_neto": 123
+     }
+    }
+   },
+   "validacion": {
+    "estado": "ok",
+    "notas": []
+   },
+   "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
+   "licencia": "dominio público (gobierno de EE. UU.)"
+  },
+  {
+   "fuente": "CFTC · Commitments of Traders",
+   "fuente_id": "cftc_cot",
+   "tipo": "posicion",
+   "producto": "azucar",
+   "variedad": "crudo n.º 11",
+   "mercado": "ICE Nueva York",
+   "zona": "mundo",
+   "unidad": "contratos",
+   "moneda": null,
+   "valor": 162051,
+   "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
+   "fecha": "2026-12-01",
+   "n_reportes": 268,
+   "rango": {
+    "min": -238217,
+    "max": 264530,
+    "semanas": 156
+   },
+   "confianza": "oficial",
+   "senal": {
+    "neto_pct_interes_abierto": 14.4,
+    "cambio_neto_semana": 7451,
+    "percentil_3_anios": 92,
+    "lectura": "Fondos en azúcar: comprados en neto, 162.051 contratos (+14,4 % del interés abierto); compraron 7.451 contratos en la semana. Su posición supera o iguala la del 92 % de las semanas de los últimos 3 años."
+   },
+   "detalle": {
+    "interes_abierto": 1126900,
+    "contrato": "contracts of 112,000 pounds",
+    "categorias": {
+     "productores": {
+      "largo": 241790,
+      "corto": 510859,
+      "spread": 0,
+      "neto": -269069,
+      "cambio_neto": -4748
+     },
+     "swaps": {
+      "largo": 245972,
+      "corto": 147746,
+      "spread": 24041,
+      "neto": 98226,
+      "cambio_neto": -14397
+     },
+     "fondos": {
+      "largo": 247772,
+      "corto": 85721,
+      "spread": 153234,
+      "neto": 162051,
+      "cambio_neto": 7451
+     },
+     "otros": {
+      "largo": 46714,
+      "corto": 88385,
+      "spread": 69003,
+      "neto": -41671,
+      "cambio_neto": -626
+     },
+     "no_reportables": {
+      "largo": 98374,
+      "corto": 47911,
+      "spread": 0,
+      "neto": 50463,
+      "cambio_neto": 12320
+     }
+    }
+   },
+   "validacion": {
+    "estado": "ok",
+    "notas": []
+   },
+   "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
+   "licencia": "dominio público (gobierno de EE. UU.)"
+  }
+ ]
+}
