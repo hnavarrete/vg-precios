@@ -1,0 +1,241 @@
+{
+ "contrato": "vg-precios/1",
+ "generado": "2026-12-19T01:15:58+00:00",
+ "fecha_ecuador": "2026-12-18",
+ "fuentes": {
+  "cftc_cot": {
+   "fecha": "2026-12-16",
+   "estado": "revisar"
+  }
+ },
+ "registros": [
+  {
+   "fuente": "CFTC · Commitments of Traders",
+   "fuente_id": "cftc_cot",
+   "tipo": "posicion",
+   "producto": "cacao",
+   "variedad": null,
+   "mercado": "ICE Nueva York",
+   "zona": "mundo",
+   "unidad": "contratos",
+   "moneda": null,
+   "valor": -18531,
+   "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
+   "fecha": "2026-12-16",
+   "n_reportes": 208,
+   "rango": {
+    "min": -23084,
+    "max": 82572,
+    "semanas": 156
+   },
+   "confianza": "revisar",
+   "senal": {
+    "neto_pct_interes_abierto": -10.9,
+    "cambio_neto_semana": -2551,
+    "percentil_3_anios": 3,
+    "lectura": "Fondos en cacao: vendidos en neto, 18.531 contratos (-10,9 % del interés abierto); vendieron 2.551 contratos en la semana. Su posición supera o iguala la del 3 % de las semanas de los últimos 3 años."
+   },
+   "detalle": {
+    "interes_abierto": 169496,
+    "contrato": "contracts of 10 metric tons",
+    "categorias": {
+     "productores": {
+      "largo": 39840,
+      "corto": 58561,
+      "spread": 0,
+      "neto": -18721,
+      "cambio_neto": 1251
+     },
+     "swaps": {
+      "largo": 42061,
+      "corto": 9135,
+      "spread": 6649,
+      "neto": 32926,
+      "cambio_neto": -42
+     },
+     "fondos": {
+      "largo": 16885,
+      "corto": 35416,
+      "spread": 22756,
+      "neto": -18531,
+      "cambio_neto": -2551
+     },
+     "otros": {
+      "largo": 11670,
+      "corto": 7909,
+      "spread": 19775,
+      "neto": 3761,
+      "cambio_neto": 978
+     },
+     "no_reportables": {
+      "largo": 9860,
+      "corto": 9295,
+      "spread": 0,
+      "neto": 565,
+      "cambio_neto": 364
+     }
+    }
+   },
+   "validacion": {
+    "estado": "revisar",
+    "notas": [
+     "el informe no es de un martes"
+    ]
+   },
+   "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
+   "licencia": "dominio público (gobierno de EE. UU.)"
+  },
+  {
+   "fuente": "CFTC · Commitments of Traders",
+   "fuente_id": "cftc_cot",
+   "tipo": "posicion",
+   "producto": "cafe",
+   "variedad": "arábica",
+   "mercado": "ICE Nueva York",
+   "zona": "mundo",
+   "unidad": "contratos",
+   "moneda": null,
+   "valor": 2052,
+   "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
+   "fecha": "2026-12-16",
+   "n_reportes": 330,
+   "rango": {
+    "min": 2052,
+    "max": 72818,
+    "semanas": 156
+   },
+   "confianza": "revisar",
+   "senal": {
+    "neto_pct_interes_abierto": 1.5,
+    "cambio_neto_semana": -1090,
+    "percentil_3_anios": 1,
+    "lectura": "Fondos en café: comprados en neto, 2.052 contratos (+1,5 % del interés abierto); vendieron 1.090 contratos en la semana. Su posición supera o iguala la del 1 % de las semanas de los últimos 3 años."
+   },
+   "detalle": {
+    "interes_abierto": 138416,
+    "contrato": "contracts of 37,500 pounds",
+    "categorias": {
+     "productores": {
+      "largo": 31998,
+      "corto": 48806,
+      "spread": 0,
+      "neto": -16808,
+      "cambio_neto": 1183
+     },
+     "swaps": {
+      "largo": 27864,
+      "corto": 17032,
+      "spread": 3253,
+      "neto": 10832,
+      "cambio_neto": 58
+     },
+     "fondos": {
+      "largo": 25768,
+      "corto": 23716,
+      "spread": 19421,
+      "neto": 2052,
+      "cambio_neto": -1090
+     },
+     "otros": {
+      "largo": 9414,
+      "corto": 4614,
+      "spread": 14504,
+      "neto": 4800,
+      "cambio_neto": 142
+     },
+     "no_reportables": {
+      "largo": 6194,
+      "corto": 7070,
+      "spread": 0,
+      "neto": -876,
+      "cambio_neto": -293
+     }
+    }
+   },
+   "validacion": {
+    "estado": "revisar",
+    "notas": [
+     "el informe no es de un martes"
+    ]
+   },
+   "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
+   "licencia": "dominio público (gobierno de EE. UU.)"
+  },
+  {
+   "fuente": "CFTC · Commitments of Traders",
+   "fuente_id": "cftc_cot",
+   "tipo": "posicion",
+   "producto": "azucar",
+   "variedad": "crudo n.º 11",
+   "mercado": "ICE Nueva York",
+   "zona": "mundo",
+   "unidad": "contratos",
+   "moneda": null,
+   "valor": 126581,
+   "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
+   "fecha": "2026-12-16",
+   "n_reportes": 263,
+   "rango": {
+    "min": -238217,
+    "max": 264530,
+    "semanas": 156
+   },
+   "confianza": "revisar",
+   "senal": {
+    "neto_pct_interes_abierto": 11.4,
+    "cambio_neto_semana": -3730,
+    "percentil_3_anios": 88,
+    "lectura": "Fondos en azúcar: comprados en neto, 126.581 contratos (+11,4 % del interés abierto); vendieron 3.730 contratos en la semana. Su posición supera o iguala la del 88 % de las semanas de los últimos 3 años."
+   },
+   "detalle": {
+    "interes_abierto": 1113939,
+    "contrato": "contracts of 112,000 pounds",
+    "categorias": {
+     "productores": {
+      "largo": 268801,
+      "corto": 507385,
+      "spread": 0,
+      "neto": -238584,
+      "cambio_neto": 15062
+     },
+     "swaps": {
+      "largo": 228814,
+      "corto": 139565,
+      "spread": 26488,
+      "neto": 89249,
+      "cambio_neto": -4832
+     },
+     "fondos": {
+      "largo": 210975,
+      "corto": 84394,
+      "spread": 142837,
+      "neto": 126581,
+      "cambio_neto": -3730
+     },
+     "otros": {
+      "largo": 57182,
+      "corto": 72446,
+      "spread": 82059,
+      "neto": -15264,
+      "cambio_neto": -2038
+     },
+     "no_reportables": {
+      "largo": 96783,
+      "corto": 58765,
+      "spread": 0,
+      "neto": 38018,
+      "cambio_neto": -4462
+     }
+    }
+   },
+   "validacion": {
+    "estado": "revisar",
+    "notas": [
+     "el informe no es de un martes"
+    ]
+   },
+   "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
+   "licencia": "dominio público (gobierno de EE. UU.)"
+  }
+ ]
+}

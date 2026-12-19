@@ -1,11 +1,11 @@
 {
  "contrato": "vg-precios/1",
- "generado": "2026-12-12T11:51:25+00:00",
- "fecha_ecuador": "2026-12-12",
+ "generado": "2026-12-19T01:15:58+00:00",
+ "fecha_ecuador": "2026-12-18",
  "fuentes": {
   "cftc_cot": {
-   "fecha": "2026-12-08",
-   "estado": "ok"
+   "fecha": "2026-12-16",
+   "estado": "revisar"
   }
  },
  "registros": [
@@ -19,66 +19,68 @@
    "zona": "mundo",
    "unidad": "contratos",
    "moneda": null,
-   "valor": -15365,
+   "valor": -18531,
    "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
-   "fecha": "2026-12-08",
-   "n_reportes": 203,
+   "fecha": "2026-12-16",
+   "n_reportes": 208,
    "rango": {
     "min": -23084,
     "max": 82572,
     "semanas": 156
    },
-   "confianza": "oficial",
+   "confianza": "revisar",
    "senal": {
-    "neto_pct_interes_abierto": -9.6,
-    "cambio_neto_semana": 1066,
-    "percentil_3_anios": 8,
-    "lectura": "Fondos en cacao: vendidos en neto, 15.365 contratos (-9,6 % del interés abierto); compraron 1.066 contratos en la semana. Su posición supera o iguala la del 8 % de las semanas de los últimos 3 años."
+    "neto_pct_interes_abierto": -10.9,
+    "cambio_neto_semana": -2551,
+    "percentil_3_anios": 3,
+    "lectura": "Fondos en cacao: vendidos en neto, 18.531 contratos (-10,9 % del interés abierto); vendieron 2.551 contratos en la semana. Su posición supera o iguala la del 3 % de las semanas de los últimos 3 años."
    },
    "detalle": {
-    "interes_abierto": 159828,
+    "interes_abierto": 169496,
     "contrato": "contracts of 10 metric tons",
     "categorias": {
      "productores": {
-      "largo": 35301,
-      "corto": 59741,
+      "largo": 39840,
+      "corto": 58561,
       "spread": 0,
-      "neto": -24440,
-      "cambio_neto": -5602
+      "neto": -18721,
+      "cambio_neto": 1251
      },
      "swaps": {
-      "largo": 43580,
-      "corto": 9264,
-      "spread": 6104,
-      "neto": 34316,
-      "cambio_neto": 1712
+      "largo": 42061,
+      "corto": 9135,
+      "spread": 6649,
+      "neto": 32926,
+      "cambio_neto": -42
      },
      "fondos": {
-      "largo": 17664,
-      "corto": 33029,
-      "spread": 20903,
-      "neto": -15365,
-      "cambio_neto": 1066
+      "largo": 16885,
+      "corto": 35416,
+      "spread": 22756,
+      "neto": -18531,
+      "cambio_neto": -2551
      },
      "otros": {
-      "largo": 10323,
-      "corto": 7558,
-      "spread": 14878,
-      "neto": 2765,
-      "cambio_neto": 705
+      "largo": 11670,
+      "corto": 7909,
+      "spread": 19775,
+      "neto": 3761,
+      "cambio_neto": 978
      },
      "no_reportables": {
-      "largo": 11075,
-      "corto": 8351,
+      "largo": 9860,
+      "corto": 9295,
       "spread": 0,
-      "neto": 2724,
-      "cambio_neto": 2119
+      "neto": 565,
+      "cambio_neto": 364
      }
     }
    },
    "validacion": {
-    "estado": "ok",
-    "notas": []
+    "estado": "revisar",
+    "notas": [
+     "el informe no es de un martes"
+    ]
    },
    "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
    "licencia": "dominio público (gobierno de EE. UU.)"
@@ -93,66 +95,68 @@
    "zona": "mundo",
    "unidad": "contratos",
    "moneda": null,
-   "valor": 3239,
+   "valor": 2052,
    "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
-   "fecha": "2026-12-08",
-   "n_reportes": 333,
+   "fecha": "2026-12-16",
+   "n_reportes": 330,
    "rango": {
-    "min": 3239,
+    "min": 2052,
     "max": 72818,
     "semanas": 156
    },
-   "confianza": "oficial",
+   "confianza": "revisar",
    "senal": {
-    "neto_pct_interes_abierto": 2.4,
-    "cambio_neto_semana": -1119,
+    "neto_pct_interes_abierto": 1.5,
+    "cambio_neto_semana": -1090,
     "percentil_3_anios": 1,
-    "lectura": "Fondos en café: comprados en neto, 3.239 contratos (+2,4 % del interés abierto); vendieron 1.119 contratos en la semana. Su posición supera o iguala la del 1 % de las semanas de los últimos 3 años."
+    "lectura": "Fondos en café: comprados en neto, 2.052 contratos (+1,5 % del interés abierto); vendieron 1.090 contratos en la semana. Su posición supera o iguala la del 1 % de las semanas de los últimos 3 años."
    },
    "detalle": {
-    "interes_abierto": 136555,
+    "interes_abierto": 138416,
     "contrato": "contracts of 37,500 pounds",
     "categorias": {
      "productores": {
-      "largo": 32871,
-      "corto": 48309,
+      "largo": 31998,
+      "corto": 48806,
       "spread": 0,
-      "neto": -15438,
-      "cambio_neto": 334
+      "neto": -16808,
+      "cambio_neto": 1183
      },
      "swaps": {
-      "largo": 27799,
-      "corto": 17260,
-      "spread": 2691,
-      "neto": 10539,
-      "cambio_neto": -204
+      "largo": 27864,
+      "corto": 17032,
+      "spread": 3253,
+      "neto": 10832,
+      "cambio_neto": 58
      },
      "fondos": {
-      "largo": 26624,
-      "corto": 23385,
-      "spread": 18687,
-      "neto": 3239,
-      "cambio_neto": -1119
+      "largo": 25768,
+      "corto": 23716,
+      "spread": 19421,
+      "neto": 2052,
+      "cambio_neto": -1090
      },
      "otros": {
-      "largo": 8304,
-      "corto": 5568,
-      "spread": 13483,
-      "neto": 2736,
-      "cambio_neto": 1117
+      "largo": 9414,
+      "corto": 4614,
+      "spread": 14504,
+      "neto": 4800,
+      "cambio_neto": 142
      },
      "no_reportables": {
-      "largo": 6096,
-      "corto": 7172,
+      "largo": 6194,
+      "corto": 7070,
       "spread": 0,
-      "neto": -1076,
-      "cambio_neto": -128
+      "neto": -876,
+      "cambio_neto": -293
      }
     }
    },
    "validacion": {
-    "estado": "ok",
-    "notas": []
+    "estado": "revisar",
+    "notas": [
+     "el informe no es de un martes"
+    ]
    },
    "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
    "licencia": "dominio público (gobierno de EE. UU.)"
@@ -167,66 +171,68 @@
    "zona": "mundo",
    "unidad": "contratos",
    "moneda": null,
-   "valor": 139431,
+   "valor": 126581,
    "que_es_valor": "posición neta de los fondos (managed money): contratos comprados menos vendidos",
-   "fecha": "2026-12-08",
-   "n_reportes": 268,
+   "fecha": "2026-12-16",
+   "n_reportes": 263,
    "rango": {
     "min": -238217,
     "max": 264530,
     "semanas": 156
    },
-   "confianza": "oficial",
+   "confianza": "revisar",
    "senal": {
-    "neto_pct_interes_abierto": 12.4,
-    "cambio_neto_semana": -22620,
-    "percentil_3_anios": 90,
-    "lectura": "Fondos en azúcar: comprados en neto, 139.431 contratos (+12,4 % del interés abierto); vendieron 22.620 contratos en la semana. Su posición supera o iguala la del 90 % de las semanas de los últimos 3 años."
+    "neto_pct_interes_abierto": 11.4,
+    "cambio_neto_semana": -3730,
+    "percentil_3_anios": 88,
+    "lectura": "Fondos en azúcar: comprados en neto, 126.581 contratos (+11,4 % del interés abierto); vendieron 3.730 contratos en la semana. Su posición supera o iguala la del 88 % de las semanas de los últimos 3 años."
    },
    "detalle": {
-    "interes_abierto": 1125882,
+    "interes_abierto": 1113939,
     "contrato": "contracts of 112,000 pounds",
     "categorias": {
      "productores": {
-      "largo": 259380,
-      "corto": 515675,
+      "largo": 268801,
+      "corto": 507385,
       "spread": 0,
-      "neto": -256295,
-      "cambio_neto": 12774
+      "neto": -238584,
+      "cambio_neto": 15062
      },
      "swaps": {
-      "largo": 242729,
-      "corto": 141166,
-      "spread": 25548,
-      "neto": 101563,
-      "cambio_neto": 3337
+      "largo": 228814,
+      "corto": 139565,
+      "spread": 26488,
+      "neto": 89249,
+      "cambio_neto": -4832
      },
      "fondos": {
-      "largo": 228700,
-      "corto": 89269,
-      "spread": 150873,
-      "neto": 139431,
-      "cambio_neto": -22620
+      "largo": 210975,
+      "corto": 84394,
+      "spread": 142837,
+      "neto": 126581,
+      "cambio_neto": -3730
      },
      "otros": {
-      "largo": 53236,
-      "corto": 77174,
-      "spread": 77401,
-      "neto": -23938,
-      "cambio_neto": 17733
+      "largo": 57182,
+      "corto": 72446,
+      "spread": 82059,
+      "neto": -15264,
+      "cambio_neto": -2038
      },
      "no_reportables": {
-      "largo": 88015,
-      "corto": 48776,
+      "largo": 96783,
+      "corto": 58765,
       "spread": 0,
-      "neto": 39239,
-      "cambio_neto": -11224
+      "neto": 38018,
+      "cambio_neto": -4462
      }
     }
    },
    "validacion": {
-    "estado": "ok",
-    "notas": []
+    "estado": "revisar",
+    "notas": [
+     "el informe no es de un martes"
+    ]
    },
    "url_fuente": "https://publicreporting.cftc.gov/stories/s/Commitments-of-Traders/r4w3-av2u/",
    "licencia": "dominio público (gobierno de EE. UU.)"

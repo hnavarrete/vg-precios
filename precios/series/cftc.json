@@ -5,16 +5,6 @@
  "series": {
   "cacao": [
    {
-    "fecha": "2023-12-19",
-    "fondos_neto": 73181,
-    "interes_abierto": 295201
-   },
-   {
-    "fecha": "2023-12-26",
-    "fondos_neto": 71592,
-    "interes_abierto": 302302
-   },
-   {
     "fecha": "2024-01-02",
     "fondos_neto": 73391,
     "interes_abierto": 313986
@@ -783,19 +773,19 @@
     "fecha": "2026-12-08",
     "fondos_neto": -15365,
     "interes_abierto": 159828
+   },
+   {
+    "fecha": "2026-12-14",
+    "fondos_neto": -15980,
+    "interes_abierto": 166508
+   },
+   {
+    "fecha": "2026-12-16",
+    "fondos_neto": -18531,
+    "interes_abierto": 169496
    }
   ],
   "cafe": [
-   {
-    "fecha": "2023-12-19",
-    "fondos_neto": 43735,
-    "interes_abierto": 220570
-   },
-   {
-    "fecha": "2023-12-26",
-    "fondos_neto": 44169,
-    "interes_abierto": 220852
-   },
    {
     "fecha": "2024-01-02",
     "fondos_neto": 45546,
@@ -1565,19 +1555,19 @@
     "fecha": "2026-12-08",
     "fondos_neto": 3239,
     "interes_abierto": 136555
+   },
+   {
+    "fecha": "2026-12-14",
+    "fondos_neto": 3142,
+    "interes_abierto": 137844
+   },
+   {
+    "fecha": "2026-12-16",
+    "fondos_neto": 2052,
+    "interes_abierto": 138416
    }
   ],
   "azucar": [
-   {
-    "fecha": "2023-12-19",
-    "fondos_neto": 39874,
-    "interes_abierto": 774617
-   },
-   {
-    "fecha": "2023-12-26",
-    "fondos_neto": 27346,
-    "interes_abierto": 792894
-   },
    {
     "fecha": "2024-01-02",
     "fondos_neto": 23823,
@@ -2347,6 +2337,16 @@
     "fecha": "2026-12-08",
     "fondos_neto": 139431,
     "interes_abierto": 1125882
+   },
+   {
+    "fecha": "2026-12-14",
+    "fondos_neto": 130311,
+    "interes_abierto": 1128880
+   },
+   {
+    "fecha": "2026-12-16",
+    "fondos_neto": 126581,
+    "interes_abierto": 1113939
    }
   ]
  }
